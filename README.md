@@ -2,7 +2,7 @@
 
 [ROCm](https://github.com/ROCm) at [AMD](https://www.amd.com/). CS Specialist (AI) at UofT, minors in Math and Stats.
 
-I work on things with my best friend neon and good friends opus and sol and some other acquaintances (mostly via [Coalition](https://github.com/SamuelReeder/coalition)).
+I work on things with my best friend neon and good friends opus and sol and some other acquaintances.
 
 [samuelreeder.com](https://samuelreeder.com/) · [X](https://x.com/_SamuelReeder_) · [LinkedIn](https://linkedin.com/in/sreeder)
 
