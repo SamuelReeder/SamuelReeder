@@ -1,6 +1,6 @@
 # Hi, I'm Samuel
 
-[ROCm](https://github.com/ROCm) at [AMD](https://www.amd.com/). CS Specialist (AI) at UofT, minors in Math and Stats.
+[ROCm](https://github.com/ROCm) at [AMD](https://www.amd.com/). CS, math, stats at UofT with AI focus.
 
 I work on things with my best friend neon and good friends opus and sol and some other acquaintances.
 
